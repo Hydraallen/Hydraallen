@@ -91,21 +91,21 @@ My repositories:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3152 commits        ████████░░░░░░░░░░░░░░░░░   32.60 % 
-🌆 Daytime                1396 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-🌃 Evening                925 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
-🌙 Night                  4197 commits        ███████████░░░░░░░░░░░░░░   43.40 % 
+🌞 Morning                3152 commits        ████████░░░░░░░░░░░░░░░░░   32.52 % 
+🌆 Daytime                1416 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+🌃 Evening                928 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+🌙 Night                  4197 commits        ███████████░░░░░░░░░░░░░░   43.30 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   3755 commits        ██████████░░░░░░░░░░░░░░░   38.83 % 
-Tuesday                  1022 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-Wednesday                870 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
-Thursday                 659 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
-Friday                   631 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-Saturday                 578 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.98 % 
-Sunday                   2155 commits        ██████░░░░░░░░░░░░░░░░░░░   22.29 % 
+Monday                   3755 commits        ██████████░░░░░░░░░░░░░░░   38.74 % 
+Tuesday                  1022 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
+Wednesday                870 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
+Thursday                 659 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Friday                   631 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
+Saturday                 578 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
+Sunday                   2178 commits        ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
 ```
 
 
@@ -115,44 +115,44 @@ Sunday                   2155 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   25 hrs 33 mins      ████████████░░░░░░░░░░░░░   48.90 % 
-Markdown                 17 hrs 47 mins      █████████░░░░░░░░░░░░░░░░   34.04 % 
-Bash                     2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-Other                    1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-TypeScript               1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+Markdown                 13 hrs 20 mins      ██████████░░░░░░░░░░░░░░░   39.04 % 
+Python                   13 hrs 18 mins      ██████████░░░░░░░░░░░░░░░   38.93 % 
+Bash                     2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+TypeScript               1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
+Other                    1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
 
 🔥 Editors: 
-Claude Code              49 hrs 45 mins      ████████████████████████░   95.19 % 
-VS Code                  2 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
+Claude Code              31 hrs 41 mins      ███████████████████████░░   92.70 % 
+VS Code                  2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
 
 💻 Operating System: 
-Mac                      52 hrs 16 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 50 hrs 34 mins (96.75%)
+⏱ AI Coding Time: 32 hrs 29 mins (95.08%)
 
-✍️ 52,366 lines written by AI, 4,852 lines written by hand (91.52% AI-written)
+✍️ 35,534 lines written by AI, 4,852 lines written by hand (87.99% AI-written)
 
-🔤 42,518,917 Input Tokens, 8,164,013 Output Tokens
+🔤 30,273,885 Input Tokens, 6,221,527 Output Tokens
 
-💵 $1607.69 Estimated AI Cost This Week
+💵 $1121.75 Estimated AI Cost This Week
 
-🧠 94 AI Sessions, 529 AI Prompts
+🧠 68 AI Sessions, 331 AI Prompts
 
-Opus                     45,887 lines        █████████████████████░░░░   84.25 % 
-Fable                    4,614 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
-GLM                      3,956 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-Sonnet                   7 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Opus                     30,980 lines        █████████████████████░░░░   83.30 % 
+GLM                      3,898 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
+Fable                    2,306 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Sonnet                   7 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.52% of written lines came from AI
-📚 Verbose Prompter — average 2,042 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 11.99% of changed lines were hand-edited
+🤖 AI-Driven — 87.99% of written lines came from AI
+📚 Verbose Prompter — average 2,432 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 16.64% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -168,7 +168,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 23:56:09 UTC
+ Last Updated on 30/11/2026 00:41:46 UTC
 <!--END_SECTION:waka-->
 
 
