@@ -70,9 +70,9 @@ My repositories:
 ![](https://github.com/Hydraallen/Hydraallen/blob/output/github-contribution-grid-snake.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C446%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C449%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-930%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-933%20hrs%2054%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -91,21 +91,21 @@ My repositories:
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3161 commits        ████████░░░░░░░░░░░░░░░░░   32.35 % 
-🌆 Daytime                1485 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-🌃 Evening                936 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-🌙 Night                  4188 commits        ███████████░░░░░░░░░░░░░░   42.87 % 
+🌞 Morning                3164 commits        ████████░░░░░░░░░░░░░░░░░   32.61 % 
+🌆 Daytime                1409 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+🌃 Evening                939 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+🌙 Night                  4190 commits        ███████████░░░░░░░░░░░░░░   43.19 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   3772 commits        ██████████░░░░░░░░░░░░░░░   38.61 % 
-Tuesday                  1051 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-Wednesday                888 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
-Thursday                 665 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
-Friday                   623 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
-Saturday                 590 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-Sunday                   2181 commits        ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
+Monday                   3775 commits        ██████████░░░░░░░░░░░░░░░   38.91 % 
+Tuesday                  1058 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
+Wednesday                888 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+Thursday                 665 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+Friday                   623 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+Saturday                 590 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Sunday                   2103 commits        █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
 ```
 
 
@@ -115,44 +115,44 @@ Sunday                   2181 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 45 hrs 27 mins      ██████████████░░░░░░░░░░░   54.50 % 
-Python                   11 hrs 28 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
-Bash                     7 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
-TypeScript               6 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
-JSON                     2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+Markdown                 39 hrs 59 mins      ███████████████░░░░░░░░░░   58.54 % 
+Python                   10 hrs 58 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+Bash                     7 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
+Text                     2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
+Other                    2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
 
 🔥 Editors: 
-Claude Code              81 hrs 44 mins      █████████████████████████   98.02 % 
-VS Code                  1 hr 39 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Claude Code              66 hrs 23 mins      ████████████████████████░   97.19 % 
+VS Code                  1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
 
 💻 Operating System: 
-Mac                      83 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      68 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 82 hrs 10 mins (98.54%)
+⏱ AI Coding Time: 66 hrs 49 mins (97.83%)
 
-✍️ 68,057 lines written by AI, 482 lines written by hand (99.3% AI-written)
+✍️ 60,770 lines written by AI, 487 lines written by hand (99.2% AI-written)
 
-🔤 86,569,769 Input Tokens, 16,661,983 Output Tokens
+🔤 65,081,705 Input Tokens, 15,030,289 Output Tokens
 
-💵 $4275.62 Estimated AI Cost This Week
+💵 $4038.43 Estimated AI Cost This Week
 
-🧠 135 AI Sessions, 656 AI Prompts
+🧠 119 AI Sessions, 613 AI Prompts
 
-Opus                     40,172 lines        ██████████████░░░░░░░░░░░   57.43 % 
-GLM                      29,772 lines        ███████████░░░░░░░░░░░░░░   42.56 % 
+Opus                     33,020 lines        █████████████░░░░░░░░░░░░   52.70 % 
+GLM                      29,631 lines        ████████████░░░░░░░░░░░░░   47.29 % 
 Sonnet                   2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.3% of written lines came from AI
-📚 Verbose Prompter — average 3,448 characters per prompt
+🤖 AI-Driven — 99.2% of written lines came from AI
+📚 Verbose Prompter — average 3,285 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.74% of changed lines were hand-edited
+🚀 High AI Trust — 0.84% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -168,7 +168,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 00:34:32 UTC
+ Last Updated on 08/12/2026 06:17:13 UTC
 <!--END_SECTION:waka-->
 
 
