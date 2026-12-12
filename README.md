@@ -115,43 +115,42 @@ Sunday                   2097 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 17 hrs 14 mins      ██████████████░░░░░░░░░░░   54.00 % 
-Bash                     6 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
-Python                   3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
-Text                     1 hr 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
-Other                    1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+Markdown                 11 hrs 42 mins      ████████████░░░░░░░░░░░░░   48.83 % 
+Bash                     6 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   26.17 % 
+Python                   2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+Other                    1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
+Text                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
 
 🔥 Editors: 
-Claude Code              30 hrs              ███████████████████████░░   93.99 % 
-VS Code                  1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
+Claude Code              22 hrs 3 mins       ███████████████████████░░   91.99 % 
+VS Code                  1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
 
 💻 Operating System: 
-Mac                      31 hrs 55 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 26 mins (95.35%)
+⏱ AI Coding Time: 22 hrs 29 mins (93.81%)
 
-✍️ 35,831 lines written by AI, 487 lines written by hand (98.66% AI-written)
+✍️ 28,066 lines written by AI, 487 lines written by hand (98.29% AI-written)
 
-🔤 30,045,044 Input Tokens, 8,150,582 Output Tokens
+🔤 19,920,003 Input Tokens, 4,581,506 Output Tokens
 
-💵 $2221.18 Estimated AI Cost This Week
+💵 $1477.28 Estimated AI Cost This Week
 
-🧠 49 AI Sessions, 324 AI Prompts
+🧠 34 AI Sessions, 231 AI Prompts
 
-GLM                      21,816 lines        ███████████████░░░░░░░░░░   59.12 % 
-Opus                     15,086 lines        ██████████░░░░░░░░░░░░░░░   40.88 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     14,304 lines        █████████████░░░░░░░░░░░░   50.50 % 
+GLM                      14,021 lines        ████████████░░░░░░░░░░░░░   49.50 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.66% of written lines came from AI
-📚 Verbose Prompter — average 3,264 characters per prompt
+🤖 AI-Driven — 98.29% of written lines came from AI
+📚 Verbose Prompter — average 2,533 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 1.42% of changed lines were hand-edited
+🚀 High AI Trust — 1.84% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -167,7 +166,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 09:27:55 UTC
+ Last Updated on 12/12/2026 09:54:53 UTC
 <!--END_SECTION:waka-->
 
 
