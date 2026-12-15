@@ -70,9 +70,9 @@ My repositories:
 ![](https://github.com/Hydraallen/Hydraallen/blob/output/github-contribution-grid-snake.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C456%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C466%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-941%20hrs%2017%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-954%20hrs%2050%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -115,42 +115,43 @@ Sunday                   2104 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 7 hrs 18 mins       █████████████████░░░░░░░░   68.22 % 
-Perl                     59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
-HTML                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
-Bash                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
-Text                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
+Markdown                 29 hrs 38 mins      ██████████████░░░░░░░░░░░   56.63 % 
+Other                    6 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Bash                     5 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+Text                     3 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Perl                     2 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 19 mins      ████████████████████████░   96.53 % 
-VS Code                  22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
+Claude Code              52 hrs 10 mins      █████████████████████████   99.72 % 
+VS Code                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 Operating System: 
-Mac                      10 hrs 42 mins      █████████████████████████   100.00 % 
+Mac                      52 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 22 mins (97.01%)
+⏱ AI Coding Time: 52 hrs 15 mins (99.85%)
 
-✍️ 27,568 lines written by AI, 8 lines written by hand (99.97% AI-written)
+✍️ 56,056 lines written by AI, 3 lines written by hand (99.99% AI-written)
 
-🔤 22,532,089 Input Tokens, 3,884,806 Output Tokens
+🔤 66,085,652 Input Tokens, 10,577,295 Output Tokens
 
-💵 $682.78 Estimated AI Cost This Week
+💵 $2456.41 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 161 AI Prompts
+🧠 179 AI Sessions, 863 AI Prompts
 
-Opus                     19,474 lines        █████████████████░░░░░░░░   69.61 % 
-GLM                      8,502 lines         ████████░░░░░░░░░░░░░░░░░   30.39 % 
+Opus                     33,475 lines        ███████████████░░░░░░░░░░   59.14 % 
+GLM                      23,126 lines        ██████████░░░░░░░░░░░░░░░   40.86 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📚 Verbose Prompter — average 4,064 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.05% of changed lines were hand-edited
+🤖 AI-Driven — 99.99% of written lines came from AI
+📚 Verbose Prompter — average 3,136 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -166,7 +167,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:11:45 UTC
+ Last Updated on 15/12/2026 14:20:18 UTC
 <!--END_SECTION:waka-->
 
 
