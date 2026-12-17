@@ -115,43 +115,43 @@ Sunday                   2104 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 23 hrs 31 mins      ████████████░░░░░░░░░░░░░   48.27 % 
-Other                    8 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
-Bash                     4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-TypeScript               2 hrs 53 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
-Python                   2 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+Markdown                 19 hrs 28 mins      ████████████░░░░░░░░░░░░░   46.27 % 
+Other                    7 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
+Bash                     4 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Perl                     2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+TypeScript               2 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
 
 🔥 Editors: 
-Claude Code              46 hrs 17 mins      ████████████████████████░   94.95 % 
-VS Code                  2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.05 % 
+Claude Code              39 hrs 37 mins      ████████████████████████░   94.15 % 
+VS Code                  2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
 
 💻 Operating System: 
-Mac                      48 hrs 45 mins      █████████████████████████   100.00 % 
+Mac                      42 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 hrs (96.41%)
+⏱ AI Coding Time: 40 hrs 20 mins (95.85%)
 
-✍️ 57,476 lines written by AI, 26 lines written by hand (99.95% AI-written)
+✍️ 53,814 lines written by AI, 26 lines written by hand (99.95% AI-written)
 
-🔤 61,426,594 Input Tokens, 9,915,534 Output Tokens
+🔤 53,809,747 Input Tokens, 8,597,563 Output Tokens
 
-💵 $2284.84 Estimated AI Cost This Week
+💵 $1825.50 Estimated AI Cost This Week
 
-🧠 168 AI Sessions, 1088 AI Prompts
+🧠 135 AI Sessions, 992 AI Prompts
 
-Opus                     33,198 lines        ██████████████░░░░░░░░░░░   57.42 % 
-GLM                      24,619 lines        ███████████░░░░░░░░░░░░░░   42.58 % 
+Opus                     29,505 lines        ██████████████░░░░░░░░░░░   54.55 % 
+GLM                      24,584 lines        ███████████░░░░░░░░░░░░░░   45.45 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.95% of written lines came from AI
-📚 Verbose Prompter — average 2,586 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.1% of changed lines were hand-edited
+📚 Verbose Prompter — average 2,477 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.11% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -167,7 +167,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 00:32:06 UTC
+ Last Updated on 17/12/2026 22:26:56 UTC
 <!--END_SECTION:waka-->
 
 
