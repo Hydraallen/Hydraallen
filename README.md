@@ -91,17 +91,17 @@ My repositories:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                4822 commits        ███████░░░░░░░░░░░░░░░░░░   28.18 % 
+🌞 Morning                4823 commits        ███████░░░░░░░░░░░░░░░░░░   28.18 % 
 🌆 Daytime                4239 commits        ██████░░░░░░░░░░░░░░░░░░░   24.77 % 
-🌃 Evening                2294 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-🌙 Night                  5758 commits        ████████░░░░░░░░░░░░░░░░░   33.65 % 
+🌃 Evening                2294 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
+🌙 Night                  5758 commits        ████████░░░░░░░░░░░░░░░░░   33.64 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   5074 commits        ███████░░░░░░░░░░░░░░░░░░   29.65 % 
+Monday                   5075 commits        ███████░░░░░░░░░░░░░░░░░░   29.65 % 
 Tuesday                  2013 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Wednesday                1642 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Wednesday                1642 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
 Thursday                 1138 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
 Friday                   1746 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
 Saturday                 1952 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
@@ -115,43 +115,42 @@ Sunday                   3548 commits        █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 12 hrs 41 mins      ██████████████████░░░░░░░   72.31 % 
-TypeScript               1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-Other                    51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
-Python                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
-Text                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
+Markdown                 4 hrs 35 mins       ████████████████████████░   96.62 % 
+Text                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Perl                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 47 mins      █████████████████████░░░░   84.29 % 
-VS Code                  2 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+VS Code                  2 hrs 34 mins       ██████████████░░░░░░░░░░░   54.05 % 
+Claude Code              2 hrs 11 mins       ███████████░░░░░░░░░░░░░░   45.95 % 
 
 💻 Operating System: 
-Mac                      17 hrs 32 mins      █████████████████████████   100.00 % 
+Mac                      4 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 51 mins (84.75%)
+⏱ AI Coding Time: 2 hrs 14 mins (47.2%)
 
-✍️ 12,024 lines written by AI, 48 lines written by hand (99.6% AI-written)
+✍️ 812 lines written by AI, 48 lines written by hand (94.42% AI-written)
 
-🔤 19,491,166 Input Tokens, 2,660,367 Output Tokens
+🔤 2,817,252 Input Tokens, 191,413 Output Tokens
 
-💵 $218.04 Estimated AI Cost This Week
+💵 $25.05 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 157 AI Prompts
+🧠 7 AI Sessions, 21 AI Prompts
 
-Opus                     13,163 lines        █████████████████████████   99.77 % 
-Fable                    31 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+Opus                     819 lines           █████████████████████████   100.00 % 
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.6% of written lines came from AI
-📚 Verbose Prompter — average 3,372 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 2.11% of changed lines were hand-edited
+🤖 AI-Driven — 94.42% of written lines came from AI
+📚 Verbose Prompter — average 4,388 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 23.19% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -167,7 +166,7 @@ Lua                      3 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 22:20:30 UTC
+ Last Updated on 27/12/2026 22:39:32 UTC
 <!--END_SECTION:waka-->
 
 
